@@ -2,7 +2,6 @@
 # Apache configuration
 
 Options -Indexes
-ServerSignature Off
 
 # UTF-8 everywhere
 AddDefaultCharset UTF-8
