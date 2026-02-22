@@ -1,8 +1,6 @@
 # HomePark — Reserved Domain Page
 # Apache configuration
 
-Options -Indexes
-
 # UTF-8 everywhere
 AddDefaultCharset UTF-8
 
